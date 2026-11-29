@@ -36,7 +36,7 @@ Each strand takes its colour from the item's colour table and textures where it 
 - Fur costs frame rate. On an RTX 3070 at 1440p, a full fur outfit (1.49M strands over 7 items) seen from 3 m runs at about 85 fps, against about 155 fps with the fur off. Every extra character in fur costs about as much again. To lessen the impact, lower Density or Strands per root in `/fur` (they apply in GPose too), but it might look a little less like fur.
 - Big fur props (blankets, padded walls) would grow many millions of strands. "Strand cap" in `/fur` (on, 4,000,000 strands per item) grows such an item with fewer, wider strands and shows a warning. They still cost a lot of frame rate and video memory.
 - Shape keys are ignored.
-- Other players and GPose actors get fur only with "Other players" turned on in `/fur`, and only where their listed items show on your screen, which for other players takes a sync plugin such as Lightless, Mare or Snowcloak. Sync plugins store mods under their own file names, so list texture paths for those items rather than material paths. Each extra fur coat costs about 230 MB of GPU memory.
+- Other players and GPose actors get fur only with "Other players" turned on in `/fur`, and only where their listed items show on your screen, which for other players takes a sync plugin such as Lightless, Mare or Snowcloak. Sync plugins store mods under their own file names, so list texture paths for those items rather than material paths. Each extra fur coat costs about 230 MB of GPU memory. Their fur stops growing once it reaches 8,000,000 strands in all (about nine coats), and more grows as others leave.
 - Only V6 `.mdl` files work.
 
 I've only tested this on one female character, so male models and other races might have problems.
