@@ -3,7 +3,7 @@
     "Author": "Minescence",
     "Name": "Fur Renderer",
     "InternalName": "FurRenderer",
-    "AssemblyVersion": "0.6.5.0",
+    "AssemblyVersion": "0.6.6.0",
     "Description": "Grows hundreds of thousands of skinned hair strands on any chosen item or minion based on their texture or material, and draws them with the GPU. Follows the dye and the scene's light. Only you see it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Minescence/FfxivFurRenderer",
@@ -23,10 +23,10 @@
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.5/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.5/latest.zip",
-    "LastUpdate": "1795884534",
-    "Changelog": "Fixed patches of light across the shaded side of the fur trims, shaped like the legs or whatever else lies behind the coat's opening. They came from the 0.6.0 fix for fur around a tail lying on the coat, which also picked up surfaces far behind the fur. That fix now only counts what lies right under the fur."
+    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.6/latest.zip",
+    "LastUpdate": "1795979648",
+    "Changelog": "Fixed a soft diagonal light across the fur trims when zooming out (since 0.6.2): the trims keep their shading at a distance. Other players' fur now stops at 8,000,000 strands in all (about nine coats), and more grows as others leave. \"Export all settings\" no longer shows your Windows user name in disk paths. A settings save that fails (for example while antivirus or a backup tool holds the file) no longer freezes the fur or opens an error window, and if the plugin's draw hook fails it logs that once and keeps drawing the fur, over the UI. A damaged human.pbd from a body mod can no longer hang the plugin, and with Game lighting at 0 the fur no longer reads leftover light data."
   }
 ]
