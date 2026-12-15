@@ -3,7 +3,7 @@
     "Author": "Minescence",
     "Name": "Fur Renderer",
     "InternalName": "FurRenderer",
-    "AssemblyVersion": "0.6.7.0",
+    "AssemblyVersion": "0.6.8.0",
     "Description": "Grows hundreds of thousands of skinned hair strands on any chosen item or minion based on their texture or material, and draws them with the GPU. Follows the dye and the scene's light. Only you see it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Minescence/FfxivFurRenderer",
@@ -23,10 +23,10 @@
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.7/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.7/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.7/latest.zip",
-    "LastUpdate": "1796072925",
-    "Changelog": "Fixed striped, wave-like shadows on the fur that moved with the camera, most visible with Smooth shadows at 100%: the fur's light no longer depends on where the coat sits on screen. The fur also takes its light from every pixel of the coat on ultrawide and 1080p screens; before, up to half of the screen's columns were skipped."
+    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
+    "LastUpdate": "1797348666",
+    "Changelog": "Fixed bright squares that flashed on fur in rain and other low-light scenes. Improved cleanup when reloading the plugin, handling of malformed model data, and fallback rendering when the normal draw hook is unavailable."
   }
 ]
