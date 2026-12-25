@@ -3,7 +3,7 @@
     "Author": "Minescence",
     "Name": "Fur Renderer",
     "InternalName": "FurRenderer",
-    "AssemblyVersion": "0.6.8.0",
+    "AssemblyVersion": "0.7.0.0",
     "Description": "Grows hundreds of thousands of skinned hair strands on any chosen item or minion based on their texture or material, and draws them with the GPU. Follows the dye and the scene's light. Only you see it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Minescence/FfxivFurRenderer",
@@ -23,10 +23,10 @@
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.6.8/latest.zip",
-    "LastUpdate": "1797348666",
-    "Changelog": "Fixed bright squares that flashed on fur in rain and other low-light scenes. Improved cleanup when reloading the plugin, handling of malformed model data, and fallback rendering when the normal draw hook is unavailable."
+    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.0/latest.zip",
+    "LastUpdate": "1798205056",
+    "Changelog": "Added Wall Fur style with built-in Wall Fur 10%, Wall Fur 25%, and Classic presets, high-albedo shading for light and pastel colours (without changing darker colours), and reorganized /fur settings into categorized tabs."
   }
 ]
