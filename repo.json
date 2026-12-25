@@ -3,7 +3,7 @@
     "Author": "Minescence",
     "Name": "Fur Renderer",
     "InternalName": "FurRenderer",
-    "AssemblyVersion": "0.7.3.0",
+    "AssemblyVersion": "0.7.4.0",
     "Description": "Grows hundreds of thousands of skinned hair strands on any chosen item or minion based on their texture or material, and draws them with the GPU. Follows the dye and the scene's light. Only you see it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Minescence/FfxivFurRenderer",
@@ -23,10 +23,10 @@
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.3/latest.zip",
-    "LastUpdate": "1798212845",
-    "Changelog": "Draws fur inside FFXIV HDR scene pass before spell VFX, underwater fog/refraction, bloom, tone-mapping, DLAA/DLSS/FSR, and nameplates so fur blends naturally into the environment and stays aligned underwater."
+    "DownloadLinkInstall": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Minescence/FfxivFurRenderer/releases/download/v0.7.4/latest.zip",
+    "LastUpdate": "1798216467",
+    "Changelog": "Fixes forward-facing fur blur after 0.7.3 by injecting after FFXIV Stage 7 furblur and automatically bypassing the plugin temporal pass when game temporal AA/upscaling (DLAA/DLSS/TSCMAA) is active."
   }
 ]
