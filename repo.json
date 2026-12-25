@@ -14,6 +14,7 @@
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
+    "CanUnloadAsync": false,
     "LoadPriority": 0,
     "ImageUrls": [],
     "IconUrl": "",
